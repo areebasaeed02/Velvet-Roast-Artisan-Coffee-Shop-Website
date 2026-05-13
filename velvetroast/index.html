@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Velvet Roast — Artisan Coffee Co.</title>
+  <meta name="description"
+    content="Velvet Roast — Where bold flavour meets slow mornings. Specialty coffee, handcrafted drinks, and a space made for staying a while." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>" />
+</head>
+
+<body>
+
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- ══════════════ NAVBAR ══════════════ -->
+  <nav class="navbar scrolled">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <span class="nav-logo-main">Velvet Roast</span>
+        <span class="nav-logo-sub">Artisan Coffee Co. · Est. 2019</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="contact.html" class="nav-cta">Reserve a Table</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile drawer -->
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html" class="active">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <!-- ══════════════ HERO ══════════════ -->
+  <section class="hero">
+    <!-- LEFT — content -->
+    <div class="hero-left container" style="padding-right:0">
+      <p class="eyebrow">Est. 2019 · San Francisco</p>
+      <h1 class="display-title">
+        Bold flavour.<br>
+        Slow mornings.<br>
+        <em>Pure ritual.</em>
+      </h1>
+      <div class="rule"></div>
+      <p class="body-text" style="max-width:420px">
+        Specialty coffee, handcrafted drinks, and a sunlit corner that feels like yours. Welcome to Velvet Roast — where
+        every cup is an event.
+      </p>
+      <div style="display:flex;gap:16px;margin-top:40px;flex-wrap:wrap">
+        <a href="contact.html" class="btn btn-glow">
+          Reserve a Table
+          <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+          </svg>
+        </a>
+        <a href="about.html" class="btn btn-ghost">Our Story</a>
+      </div>
+      <div class="hero-scroll-hint">
+        <div class="hero-scroll-line"></div>
+        Scroll to explore
+      </div>
+    </div>
+
+    <!-- RIGHT — photo -->
+    <div class="hero-right">
+      <div class="hero-right-img"
+        style="background-image:url('assets/images/hero-cup.jpg'),url('https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=900&q=90')">
+      </div>
+      <!-- Diagonal overlap -->
+      <div class="hero-diagonal"></div>
+      <!-- Floating badge -->
+      <div class="hero-float-badge">
+        <div class="hero-float-badge-row">
+          <span class="hero-float-badge-num">4.9</span>
+          <span class="hero-float-badge-unit">★</span>
+        </div>
+        <div class="hero-float-badge-label">Rated by 2,400+ guests</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ MARQUEE ══════════════ -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span class="marquee-item">Specialty Espresso<span class="marquee-dot"></span></span>
+      <span class="marquee-item">Single-Origin Pour Overs<span class="marquee-dot"></span></span>
+      <span class="marquee-item">Nitro Cold Brew on Tap<span class="marquee-dot"></span></span>
+      <span class="marquee-item">House-Baked Croissants<span class="marquee-dot"></span></span>
+      <span class="marquee-item">Seasonal Lattes<span class="marquee-dot"></span></span>
+      <span class="marquee-item">Plant-Based Options<span class="marquee-dot"></span></span>
+      <span class="marquee-item">Live Jazz Sundays<span class="marquee-dot"></span></span>
+      <span class="marquee-item">Specialty Espresso<span class="marquee-dot"></span></span>
+      <span class="marquee-item">Single-Origin Pour Overs<span class="marquee-dot"></span></span>
+      <span class="marquee-item">Nitro Cold Brew on Tap<span class="marquee-dot"></span></span>
+      <span class="marquee-item">House-Baked Croissants<span class="marquee-dot"></span></span>
+      <span class="marquee-item">Seasonal Lattes<span class="marquee-dot"></span></span>
+      <span class="marquee-item">Plant-Based Options<span class="marquee-dot"></span></span>
+      <span class="marquee-item">Live Jazz Sundays<span class="marquee-dot"></span></span>
+    </div>
+  </div>
+
+  <!-- ══════════════ MENU ══════════════ -->
+  <section class="menu-section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow anim-up">Signature Menu</p>
+          <h2 class="display-title anim-up" style="font-size:clamp(2rem,4vw,3.4rem)">
+            Crafted with<br><em>obsession.</em>
+          </h2>
+        </div>
+        <a href="contact.html" class="btn btn-ghost anim-up">Full Menu PDF ↗</a>
+      </div>
+
+      <div class="menu-grid">
+
+        <!-- Card 1 -->
+        <div class="menu-card anim-up">
+          <div class="menu-card-img">
+            <img src="assets/images/espresso.jpg"
+              onerror="this.src='https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?w=600&q=85'"
+              alt="Signature Espresso" loading="lazy" />
+            <div class="menu-card-img-badge">$4.50</div>
+          </div>
+          <div class="menu-card-body">
+            <span class="menu-card-tag">Hot · Espresso</span>
+            <div class="menu-card-name">Signature Espresso</div>
+            <p class="menu-card-desc">Double shot of our house blend — Ethiopian Yirgacheffe and Colombian Huila. Bold,
+              complex, silky finish.</p>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="menu-card anim-up">
+          <div class="menu-card-img">
+            <img src="assets/images/cold-brew.jpg"
+              onerror="this.src='https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600&q=85'"
+              alt="Nitro Cold Brew" loading="lazy" />
+            <div class="menu-card-img-badge">$5.80</div>
+          </div>
+          <div class="menu-card-body">
+            <span class="menu-card-tag">Cold · Fan Favourite</span>
+            <div class="menu-card-name">Nitro Cold Brew</div>
+            <p class="menu-card-desc">24-hour cold brew, nitrogen-charged for a creamy cascade. Naturally sweet without
+              a grain of sugar.</p>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="menu-card anim-up">
+          <div class="menu-card-img">
+            <img src="assets/images/latte.jpg"
+              onerror="this.src='https://images.unsplash.com/photo-1541167760496-1628856ab772?w=600&q=85'"
+              alt="Rose Cardamom Latte" loading="lazy" />
+            <div class="menu-card-img-badge">$6.50</div>
+          </div>
+          <div class="menu-card-body">
+            <span class="menu-card-tag">Hot · Seasonal</span>
+            <div class="menu-card-name">Rose Cardamom Latte</div>
+            <p class="menu-card-desc">Steamed oat milk, espresso, house rose syrup, and a whisper of cardamom. Floral,
+              warming, unforgettable.</p>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="menu-card anim-up">
+          <div class="menu-card-img">
+            <img src="assets/images/matcha.jpg"
+              onerror="this.src='https://images.unsplash.com/photo-1536256263959-770b48d82b0a?w=600&q=85'"
+              alt="Ceremonial Matcha" loading="lazy" />
+            <div class="menu-card-img-badge">$6.00</div>
+          </div>
+          <div class="menu-card-body">
+            <span class="menu-card-tag">Hot / Iced · Caffeine-Light</span>
+            <div class="menu-card-name">Ceremonial Matcha</div>
+            <p class="menu-card-desc">Organic ceremonial-grade matcha whisked with steamed milk and a touch of vanilla
+              honey. Earth and calm.</p>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="menu-card anim-up">
+          <div class="menu-card-img">
+            <img src="assets/images/croissant.jpg"
+              onerror="this.src='https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600&q=85'"
+              alt="Almond Croissant" loading="lazy" />
+            <div class="menu-card-img-badge">$5.20</div>
+          </div>
+          <div class="menu-card-body">
+            <span class="menu-card-tag">Pastry · Baked Daily</span>
+            <div class="menu-card-name">Almond Croissant</div>
+            <p class="menu-card-desc">Twice-baked with house frangipane, flaked almonds, powdered sugar. Hot from the
+              oven at 8am every day.</p>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="menu-card anim-up">
+          <div class="menu-card-img">
+            <img src="assets/images/olive-cake.jpg"
+              onerror="this.src='https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=600&q=85'"
+              alt="Olive Oil Cake" loading="lazy" />
+            <div class="menu-card-img-badge">$4.80</div>
+          </div>
+          <div class="menu-card-body">
+            <span class="menu-card-tag">Pastry · Vegan Option</span>
+            <div class="menu-card-name">Olive Oil Cake</div>
+            <p class="menu-card-desc">Lemon-scented, incredibly moist, made with Sicilian extra-virgin olive oil. Pairs
+              with every drink on our menu.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ FEATURE SPLIT ══════════════ -->
+  <section class="feature-section">
+    <div class="feature-left">
+      <div class="feature-left-img"
+        style="background-image:url('assets/images/about-interior.jpg'),url('https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=900&q=90')">
+      </div>
+      <div class="feature-quote">
+        <p>"Coffee is a language in itself — and at Velvet Roast, we speak it fluently."</p>
+        <span>— Maya Reyes, Co-Founder</span>
+      </div>
+    </div>
+    <div class="feature-right">
+      <p class="eyebrow anim-up">Why Velvet Roast</p>
+      <h2 class="display-title anim-up" style="font-size:clamp(1.8rem,3vw,2.8rem);margin-bottom:32px">
+        Sourced with care.<br><em>Served with soul.</em>
+      </h2>
+      <div class="feature-bullet anim-up">
+        <div class="feature-bullet-icon">🌍</div>
+        <div>
+          <div class="feature-bullet-title">Direct-Trade Sourcing</div>
+          <p class="feature-bullet-text">Every bean sourced personally from 6 family farms across Ethiopia, Colombia,
+            and Guatemala.</p>
+        </div>
+      </div>
+      <div class="feature-bullet anim-up">
+        <div class="feature-bullet-icon">🔥</div>
+        <div>
+          <div class="feature-bullet-title">Weekly In-House Roasting</div>
+          <p class="feature-bullet-text">We roast every Tuesday morning. Your cup is never more than 7 days from the
+            roaster.</p>
+        </div>
+      </div>
+      <div class="feature-bullet anim-up">
+        <div class="feature-bullet-icon">♻️</div>
+        <div>
+          <div class="feature-bullet-title">Zero-Waste Kitchen</div>
+          <p class="feature-bullet-text">Compostable packaging, supplier waste audits, and a refill-your-cup discount
+            every visit.</p>
+        </div>
+      </div>
+      <a href="about.html" class="btn btn-glow anim-up" style="margin-top:12px">
+        Read Our Full Story
+        <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+        </svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- ══════════════ FOOTER ══════════════ -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo-text">Velvet Roast ☕</div>
+        <p class="footer-copy">© 2026 Velvet Roast Coffee Co. · San Francisco, CA</p>
+        <nav class="footer-nav">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/nav.js"></script>
+</body>
+
+</html>

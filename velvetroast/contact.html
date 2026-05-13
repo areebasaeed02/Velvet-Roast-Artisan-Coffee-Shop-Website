@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact & Reserve — Velvet Roast Coffee Co.</title>
+  <meta name="description" content="Reserve a table, ask a question, or just say hello. Velvet Roast is open 7 days a week in the Mission District, San Francisco."/>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>"/>
+</head>
+<body>
+
+<div id="cursor-dot"></div>
+<div id="cursor-ring"></div>
+
+<!-- ══════════════ NAVBAR ══════════════ -->
+<nav class="navbar scrolled">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <span class="nav-logo-main">Velvet Roast</span>
+      <span class="nav-logo-sub">Artisan Coffee Co. · Est. 2019</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+      <li><a href="contact.html" class="nav-cta">Reserve a Table</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="mobile-nav" id="mobileNav">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="contact.html" class="active">Contact</a>
+</div>
+
+<!-- ══════════════ PAGE INTRO ══════════════ -->
+<div class="container">
+  <div class="page-intro">
+    <p class="eyebrow" style="justify-content:center">Get in Touch</p>
+    <h1 class="display-title" style="font-size:clamp(2.6rem,6vw,5rem)">
+      Come sit<br><em>with us.</em>
+    </h1>
+  </div>
+</div>
+
+<!-- ══════════════ CONTACT MAIN ══════════════ -->
+<section class="container" style="padding-bottom:80px">
+  <div class="contact-grid">
+
+    <!-- LEFT — info + photo -->
+    <div>
+      <p class="eyebrow anim-up">Find Us</p>
+      <h2 class="display-title anim-up" style="font-size:clamp(1.6rem,3vw,2.4rem);margin-bottom:20px">
+        Open every day,<br><em>rain or shine.</em>
+      </h2>
+      <div class="rule anim-up"></div>
+      <p class="body-text anim-up" style="margin-bottom:32px">
+        Whether you want to reserve a table for a special morning, ask about our beans, or simply tell us you loved the latte — we're always happy to hear from you.
+      </p>
+
+      <!-- Café photo -->
+      <div class="contact-img-wrap anim-up">
+        <img
+          src="assets/images/contact-cafe.jpg"
+          onerror="this.src='https://images.unsplash.com/photo-1521017432531-fbd92d768814?w=900&q=90'"
+          alt="Velvet Roast café ambience"
+          style="width:100%;height:100%;object-fit:cover"/>
+      </div>
+
+      <div class="contact-detail-list">
+        <div class="contact-detail anim-up">
+          <div class="contact-detail-icon">📍</div>
+          <div>
+            <div class="contact-detail-label">Address</div>
+            <div class="contact-detail-val">318 Valencia Street,<br>Mission District, SF 94103</div>
+          </div>
+        </div>
+        <div class="contact-detail anim-up">
+          <div class="contact-detail-icon">📞</div>
+          <div>
+            <div class="contact-detail-label">Phone</div>
+            <div class="contact-detail-val">+1 (415) 832 4490</div>
+          </div>
+        </div>
+        <div class="contact-detail anim-up">
+          <div class="contact-detail-icon">📧</div>
+          <div>
+            <div class="contact-detail-label">Email</div>
+            <div class="contact-detail-val">hello@velvetroast.coffee</div>
+          </div>
+        </div>
+        <div class="contact-detail anim-up">
+          <div class="contact-detail-icon">📸</div>
+          <div>
+            <div class="contact-detail-label">Instagram</div>
+            <div class="contact-detail-val">@velvetroast.coffee</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT — reservation form -->
+    <div class="anim-up">
+      <div class="form-card">
+
+        <!-- Form -->
+        <div id="formWrap">
+          <div class="form-card-title">Reserve a Table</div>
+          <p class="form-card-sub">Fill in the details and we'll confirm your reservation within a few hours.</p>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="f-name">Your Name</label>
+              <input type="text" id="f-name" placeholder="e.g. Aisha Khan"/>
+            </div>
+            <div class="form-group">
+              <label for="f-email">Email Address</label>
+              <input type="email" id="f-email" placeholder="aisha@email.com"/>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="f-date">Preferred Date</label>
+              <input type="date" id="f-date"/>
+            </div>
+            <div class="form-group">
+              <label for="f-time">Preferred Time</label>
+              <input type="time" id="f-time" min="07:00" max="20:00"/>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="f-guests">Number of Guests</label>
+            <select id="f-guests">
+              <option value="" disabled selected>Select…</option>
+              <option>1 guest</option>
+              <option>2 guests</option>
+              <option>3–4 guests</option>
+              <option>5–6 guests</option>
+              <option>7+ guests (large group)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="f-drink">Favourite Drink (optional)</label>
+            <select id="f-drink">
+              <option value="" disabled selected>What are you craving?</option>
+              <option>Signature Espresso</option>
+              <option>Nitro Cold Brew</option>
+              <option>Rose Cardamom Latte</option>
+              <option>Ceremonial Matcha</option>
+              <option>Pour Over</option>
+              <option>Surprise me!</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="f-message">Special Requests or Notes</label>
+            <textarea id="f-message" placeholder="Allergies, celebrations, preferred seating area…"></textarea>
+          </div>
+
+          <div class="form-submit">
+            <span class="form-privacy">🔒 Your details are never shared.</span>
+            <button class="btn-amber" id="sendBtn">
+              Reserve Now
+              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Success state -->
+        <div class="form-success-msg" id="formSuccess">
+          <div class="success-icon">☕</div>
+          <h3>Reservation Received!</h3>
+          <p style="margin-bottom:28px">We'll confirm your table via email within a few hours. See you soon — your cup is already waiting.</p>
+          <button class="btn-amber" id="resetBtn" style="margin-inline:auto">
+            Make Another Reservation
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Hours strip -->
+  <div class="hours-strip">
+    <div class="hours-block anim-up">
+      <div class="hours-day">Monday — Friday</div>
+      <div class="hours-time">7:00 am – 8:00 pm</div>
+    </div>
+    <div class="hours-block anim-up">
+      <div class="hours-day">Saturday</div>
+      <div class="hours-time">8:00 am – 9:00 pm</div>
+    </div>
+    <div class="hours-block anim-up">
+      <div class="hours-day">Sunday</div>
+      <div class="hours-time">9:00 am – 6:00 pm</div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ MAP STRIP ══════════════ -->
+<section style="height:300px;background:linear-gradient(135deg,var(--mocha),var(--ink));display:flex;align-items:center;justify-content:center;flex-direction:column;gap:14px;border-top:1px solid rgba(245,158,11,0.1)">
+  <span style="font-size:3rem">📍</span>
+  <p style="font-family:var(--ff-display);font-size:1.5rem;font-style:italic;background:linear-gradient(135deg,var(--amber-glow),var(--terra-soft));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">
+    318 Valencia Street, San Francisco
+  </p>
+  <p style="font-size:0.7rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--text-dim)">
+    Mission District · Near 16th St BART Station
+  </p>
+</section>
+
+<!-- ══════════════ FOOTER ══════════════ -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-logo-text">Velvet Roast ☕</div>
+      <p class="footer-copy">© 2025 Velvet Roast Coffee Co. · San Francisco, CA</p>
+      <nav class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<script src="js/nav.js"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const formWrap   = document.getElementById('formWrap');
+    const successMsg = document.getElementById('formSuccess');
+    const sendBtn    = document.getElementById('sendBtn');
+    const resetBtn   = document.getElementById('resetBtn');
+
+    sendBtn.addEventListener('click', () => {
+      const name    = document.getElementById('f-name').value.trim();
+      const email   = document.getElementById('f-email').value.trim();
+      const message = document.getElementById('f-message').value.trim();
+
+      if (!name || !email) {
+        sendBtn.style.transform = 'translateX(-5px)';
+        setTimeout(() => sendBtn.style.transform = 'translateX(5px)', 100);
+        setTimeout(() => sendBtn.style.transform = '', 200);
+        return;
+      }
+      if (!/\S+@\S+\.\S+/.test(email)) {
+        document.getElementById('f-email').focus();
+        document.getElementById('f-email').style.borderColor = 'var(--terra)';
+        return;
+      }
+      sendBtn.textContent = 'Sending…';
+      sendBtn.style.opacity = '0.7';
+      setTimeout(() => {
+        formWrap.style.display = 'none';
+        successMsg.classList.add('show');
+      }, 900);
+    });
+
+    resetBtn.addEventListener('click', () => {
+      formWrap.style.display = '';
+      successMsg.classList.remove('show');
+      sendBtn.innerHTML = 'Reserve Now <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>';
+      sendBtn.style.opacity = '';
+      document.querySelectorAll('#formWrap input, #formWrap textarea').forEach(el => el.value = '');
+      document.getElementById('f-guests').selectedIndex = 0;
+      document.getElementById('f-drink').selectedIndex = 0;
+    });
+  });
+</script>
+</body>
+</html>
